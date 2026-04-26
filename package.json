@@ -1,0 +1,6 @@
+{
+  "name": "AI Web-to-Markdown API",
+  "description": "A micro-utility API that converts messy websites into token-efficient Markdown for AI agents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
